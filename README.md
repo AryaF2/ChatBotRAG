@@ -1,6 +1,6 @@
 # Chatbot FAQ Akademik Program Studi
 
-Proyek Mini Mata Kuliah **Kecerdasan Artifisial (52336)** — Semester Ganjil 2026/2027  
+Proyek Mini Mata Kuliah **Kecerdasan Artifisial** — Semester Ganjil 2026/2027  
 Program Studi Ilmu Komputer, Fakultas Sains dan Ilmu Komputer, Universitas Pertamina  
 Dosen Pengampu: Ade Irawan, Ph.D.
 
