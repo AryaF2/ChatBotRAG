@@ -1,2 +1,2 @@
 # ChatBotRAG
-Tubes AI Chatbot Akademik
+Tugas Besar AI Chatbot Akademik
