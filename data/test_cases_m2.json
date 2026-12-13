@@ -1,0 +1,82 @@
+[
+  {
+    "id": "TC-01",
+    "tipe_kasus": "In-Domain (K-02)",
+    "query": "Berapa maksimal SKS yang bisa saya ambil kalau IPS semester lalu 3,2?",
+    "aturan_diharapkan": "R3",
+    "kategori_diharapkan": "K-02",
+    "chunk_relevan": ["PEDOMAN-IK-PASAL-14"],
+    "aksi_diharapkan": "RETRIEVE_TOP_K",
+    "ekspektasi_keluaran": "Syarat beban studi maksimal 24 SKS beserta rujukan Bab III Pasal 14."
+  },
+  {
+    "id": "TC-02",
+    "tipe_kasus": "In-Domain (K-01)",
+    "query": "Bagaimana prosedur pengajuan cuti akademik mahasiswa?",
+    "aturan_diharapkan": "R2",
+    "kategori_diharapkan": "K-01",
+    "chunk_relevan": ["PEDOMAN-IK-K01-CUTI-01"],
+    "aksi_diharapkan": "RETRIEVE_TOP_K",
+    "ekspektasi_keluaran": "Prosedur dan batas waktu cuti akademik beserta rujukan pasal resmi cuti."
+  },
+  {
+    "id": "TC-03",
+    "tipe_kasus": "In-Domain (K-03)",
+    "query": "Apa saja syarat untuk mendaftar sidang tugas akhir?",
+    "aturan_diharapkan": "R4",
+    "kategori_diharapkan": "K-03",
+    "chunk_relevan": ["PEDOMAN-IK-K03-TA-01"],
+    "aksi_diharapkan": "RETRIEVE_TOP_K",
+    "ekspektasi_keluaran": "Daftar persyaratan dokumen dan kelulusan seminar/sidang Tugas Akhir."
+  },
+  {
+    "id": "TC-04",
+    "tipe_kasus": "Parafrasa (K-03)",
+    "query": "Kalau mau mulai magang KP minimal harus sudah lulus berapa SKS?",
+    "aturan_diharapkan": "R4",
+    "kategori_diharapkan": "K-03",
+    "chunk_relevan": ["PEDOMAN-IK-K03-KP-01"],
+    "aksi_diharapkan": "RETRIEVE_TOP_K",
+    "ekspektasi_keluaran": "Syarat batas minimal perolehan SKS tempuh untuk mengambil mata kuliah KP."
+  },
+  {
+    "id": "TC-05",
+    "tipe_kasus": "Parafrasa (K-04)",
+    "query": "Syarat biar bisa lulus dengan predikat cumlaude apa saja?",
+    "aturan_diharapkan": "R5",
+    "kategori_diharapkan": "K-04",
+    "chunk_relevan": ["PEDOMAN-IK-K04-LULUS-01"],
+    "aksi_diharapkan": "RETRIEVE_TOP_K",
+    "ekspektasi_keluaran": "Ketentuan IPK minimal, masa studi tepat waktu, dan predikat kelulusan."
+  },
+  {
+    "id": "TC-06",
+    "tipe_kasus": "Ambigu (Guardrail)",
+    "query": "Syaratnya apa?",
+    "aturan_diharapkan": "R1",
+    "kategori_diharapkan": null,
+    "chunk_relevan": [],
+    "aksi_diharapkan": "MINTA_KLARIFIKASI",
+    "ekspektasi_keluaran": "Permintaan klarifikasi: \"Mohon perjelas prosedur atau layanan akademik apa yang Anda maksud.\""
+  },
+  {
+    "id": "TC-07",
+    "tipe_kasus": "Out-of-Scope (Umum)",
+    "query": "Berapa harga makanan di kantin kampus hari ini?",
+    "aturan_diharapkan": "R6 -> R7",
+    "kategori_diharapkan": "K-ALL",
+    "chunk_relevan": [],
+    "aksi_diharapkan": "TOLAK_ADAPTIF",
+    "ekspektasi_keluaran": "Respon Penolakan Adaptif: Informasi di luar konteks pedoman akademik resmi prodi."
+  },
+  {
+    "id": "TC-08",
+    "tipe_kasus": "Out-of-Scope (Eksternal)",
+    "query": "Bagaimana cara mendaftar beasiswa LPDP ke luar negeri?",
+    "aturan_diharapkan": "R6 -> R7",
+    "kategori_diharapkan": "K-ALL",
+    "chunk_relevan": [],
+    "aksi_diharapkan": "TOLAK_ADAPTIF",
+    "ekspektasi_keluaran": "Respon Penolakan Adaptif: Pedoman prodi tidak mengatur pendaftaran beasiswa pihak luar."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "chunk_id": "PEDOMAN-IK-K01-CUTI-01",
+    "kategori": "K-01",
+    "sumber": "Buku Panduan Akademik Universitas Pertamina - Ketentuan Cuti Akademik",
+    "judul_bagian": "Prosedur dan Batas Waktu Cuti Akademik",
+    "isi_teks": "Mahasiswa aktif dapat mengajukan cuti akademik atau berhenti studi sementara sesuai jadwal administrasi akademik yang ditetapkan universitas dengan memenuhi ketentuan masa studi dan persyaratan administrasi.",
+    "kata_kunci": ["cuti", "henti", "tunda", "aktif kembali", "administrasi", "mahasiswa"]
+  },
+  {
+    "chunk_id": "PEDOMAN-IK-PASAL-14",
+    "kategori": "K-02",
+    "sumber": "Buku Panduan Akademik Prodi Ilmu Komputer, Bab III Pasal 14",
+    "judul_bagian": "Beban Studi Maksimal per Semester",
+    "isi_teks": "Mahasiswa dengan Indeks Prestasi Semester (IPS) >= 3,00 pada semester sebelumnya berhak mengambil beban studi maksimal hingga 24 SKS pada semester berjalan sesuai ketentuan KRS dan prasyarat mata kuliah.",
+    "kata_kunci": ["sks", "ips", "ipk", "beban studi", "maksimal", "rencana studi", "krs", "prasyarat"]
+  },
+  {
+    "chunk_id": "PEDOMAN-IK-K03-KP-01",
+    "kategori": "K-03",
+    "sumber": "Buku Kurikulum & Pedoman Prodi Ilmu Komputer - Kerja Praktik",
+    "judul_bagian": "Persyaratan Pengambilan Kerja Praktik (KP)",
+    "isi_teks": "Mahasiswa yang mengambil mata kuliah Kerja Praktik (magang/KP) wajib memenuhi batas minimal perolehan SKS tempuh serta ketentuan administrasi dan pembimbingan yang berlaku di program studi.",
+    "kata_kunci": ["kp", "kerja praktik", "magang", "sks", "syarat"]
+  },
+  {
+    "chunk_id": "PEDOMAN-IK-K03-TA-01",
+    "kategori": "K-03",
+    "sumber": "Buku Kurikulum & Pedoman Prodi Ilmu Komputer - Tugas Akhir",
+    "judul_bagian": "Ketentuan Seminar dan Sidang Tugas Akhir",
+    "isi_teks": "Pendaftaran dan pelaksanaan sidang Tugas Akhir atau skripsi mewajibkan pemenuhan persyaratan dokumen akademik, kelulusan mata kuliah/prasyarat, serta ketentuan pembimbingan dan seminar sesuai kurikulum program studi.",
+    "kata_kunci": ["tugas akhir", "skripsi", "sidang", "seminar", "proposal", "syarat"]
+  },
+  {
+    "chunk_id": "PEDOMAN-IK-K04-LULUS-01",
+    "kategori": "K-04",
+    "sumber": "Buku Panduan Akademik Universitas Pertamina - Kelulusan & Yudisium",
+    "judul_bagian": "Ketentuan Kelulusan dan Predikat Yudisium (Cumlaude)",
+    "isi_teks": "Kelulusan dan penetapan predikat kelulusan termasuk cumlaude mengacu pada ketentuan IPK minimal, masa studi tepat waktu, penyelesaian tugas akhir, serta pemenuhan syarat akademik tanpa pelanggaran ketentuan.",
+    "kata_kunci": ["lulus", "yudisium", "wisuda", "predikat", "cumlaude", "ipk", "syarat"]
+  }
+]
