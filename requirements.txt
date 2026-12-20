@@ -1,0 +1,6 @@
+# Dependensi Prototipe v1 (Milestone 3) - Chatbot FAQ Akademik Prodi Ilmu Komputer
+# Seluruh teknik AI inti (Rule Engine R1-R7 & TF-IDF Cosine Retriever) berjalan
+# menggunakan Python Standard Library (Python 3.10+) tanpa dependensi eksternal wajib.
+#
+# Opsional (untuk stemming bahasa Indonesia berbasis kamus; sistem memiliki fallback ringan):
+# PySastrawi>=1.2.0

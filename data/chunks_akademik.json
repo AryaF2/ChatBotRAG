@@ -12,7 +12,7 @@
     "kategori": "K-02",
     "sumber": "Buku Panduan Akademik Prodi Ilmu Komputer, Bab III Pasal 14",
     "judul_bagian": "Beban Studi Maksimal per Semester",
-    "isi_teks": "Mahasiswa dengan Indeks Prestasi Semester (IPS) >= 3,00 pada semester sebelumnya berhak mengambil beban studi maksimal hingga 24 SKS pada semester berjalan sesuai ketentuan KRS dan prasyarat mata kuliah.",
+    "isi_teks": "Mahasiswa dengan Indeks Prestasi Semester (IPS) >= 3,00 pada semester sebelumnya berhak mengambil beban studi maksimal hingga 24 SKS pada semester berjalan sesuai ketentuan KRS dan prasyarat mata kuliah.jika mahasiswa tersebut ipk <= 3,00 maka beban studi maksimal yang dapat diambil adalah 20 SKS pada semester berjalan sesuai ketentuan KRS dan prasyarat mata kuliah.",
     "kata_kunci": ["sks", "ips", "ipk", "beban studi", "maksimal", "rencana studi", "krs", "prasyarat"]
   },
   {
