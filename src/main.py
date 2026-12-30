@@ -1,4 +1,4 @@
-"""Antarmuka CLI untuk menjalankan Prototipe v1 Chatbot FAQ Akademik (M3)."""
+"""Antarmuka CLI untuk menjalankan Prototipe v1/v2 Chatbot FAQ Akademik (M3-M4)."""
 
 from __future__ import annotations
 
@@ -10,17 +10,26 @@ ROOT_DIR = Path(__file__).resolve().parent.parent
 if str(ROOT_DIR) not in sys.path:
     sys.path.insert(0, str(ROOT_DIR))
 
-from src.chatbot import AcademicFAQChatbot  # noqa: E402
+from src.chatbot import VALID_MODES, AcademicFAQChatbot  # noqa: E402
 
 
 def _print_response(resp) -> None:
     print("-" * 70)
+    print(f"Mode           : {resp.mode}")
     print(f"Kueri          : {resp.query}")
     print(f"Aturan Aktif   : {resp.aturan_akhir}")
     print(f"Kategori       : {resp.kategori}")
     print(f"Aksi           : {resp.aksi}")
     print(f"Skor Maksimal  : {resp.skor_tertinggi:.4f}")
-    print(f"Latensi        : {resp.latensi_ms:.2f} ms")
+    print(f"Latensi Total  : {resp.latensi_ms:.2f} ms")
+    if resp.llm_called:
+        print(
+            f"LLM Usage      : model={resp.llm_model} | "
+            f"prompt={resp.prompt_tokens} | output={resp.output_tokens} | "
+            f"total={resp.total_tokens} | llm_latency={resp.llm_latency_ms:.2f} ms"
+        )
+        if resp.llm_error:
+            print(f"LLM Error      : {resp.llm_error}")
     if resp.retrieved_chunks:
         chunk_info = ", ".join(
             f"{rc.chunk.chunk_id} ({rc.score:.4f})" for rc in resp.retrieved_chunks
@@ -33,7 +42,7 @@ def _print_response(resp) -> None:
 
 def main() -> int:
     parser = argparse.ArgumentParser(
-        description="Prototipe v1 Chatbot FAQ Akademik Prodi Ilmu Komputer (M3)."
+        description="Prototipe v1/v2 Chatbot FAQ Akademik Prodi Ilmu Komputer (M3-M4)."
     )
     parser.add_argument(
         "-q",
@@ -41,6 +50,19 @@ def main() -> int:
         type=str,
         default=None,
         help="Jalankan satu kueri langsung lalu keluar.",
+    )
+    parser.add_argument(
+        "--mode",
+        type=str,
+        choices=VALID_MODES,
+        default="rag",
+        help="Mode eksekusi: 'rag' (Prototipe v2), 'baseline' (LLM tanpa RAG), atau 'v1' (lokal tanpa LLM).",
+    )
+    parser.add_argument(
+        "--model",
+        type=str,
+        default=None,
+        help="Override nama model Gemini (default dari GEMINI_MODEL atau gemini-3.5-flash-lite).",
     )
     parser.add_argument(
         "--tau",
@@ -56,14 +78,21 @@ def main() -> int:
     )
     args = parser.parse_args()
 
-    bot = AcademicFAQChatbot(top_k=args.top_k, tau=args.tau)
+    bot = AcademicFAQChatbot(
+        top_k=args.top_k,
+        tau=args.tau,
+        mode=args.mode,
+        model=args.model,
+    )
 
     if args.query is not None:
         resp = bot.answer(args.query)
         _print_response(resp)
         return 0
 
-    print("=== Chatbot FAQ Akademik Program Studi Ilmu Komputer (Prototipe v1 - M3) ===")
+    print(
+        f"=== Chatbot FAQ Akademik Prodi Ilmu Komputer (Mode: {args.mode.upper()}) ==="
+    )
     print("Ketik pertanyaan akademik Anda, atau ketik 'keluar' / 'exit' untuk berhenti.\n")
 
     while True:

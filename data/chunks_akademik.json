@@ -8,12 +8,36 @@
     "kata_kunci": ["cuti", "henti", "tunda", "aktif kembali", "administrasi", "mahasiswa"]
   },
   {
+    "chunk_id": "PEDOMAN-IK-K01-CUTI-02",
+    "kategori": "K-01",
+    "sumber": "Buku Panduan Akademik Universitas Pertamina - Status Non-Aktif dan Pengaktifan Kembali",
+    "judul_bagian": "Ketentuan Status Non-Aktif dan Pengaktifan Kembali Mahasiswa",
+    "isi_teks": "Mahasiswa yang tidak melakukan registrasi ulang tanpa persetujuan cuti resmi akan berstatus non-aktif dan tetap diperhitungkan dalam batas masa studi. Mahasiswa yang telah selesai menjalani cuti akademik wajib mengajukan permohonan aktif kembali sesuai jadwal registrasi sebelum mengisi KRS.",
+    "kata_kunci": ["cuti", "non-aktif", "non aktif", "aktif kembali", "registrasi", "henti", "tunda"]
+  },
+  {
     "chunk_id": "PEDOMAN-IK-PASAL-14",
     "kategori": "K-02",
     "sumber": "Buku Panduan Akademik Prodi Ilmu Komputer, Bab III Pasal 14",
     "judul_bagian": "Beban Studi Maksimal per Semester",
-    "isi_teks": "Mahasiswa dengan Indeks Prestasi Semester (IPS) >= 3,00 pada semester sebelumnya berhak mengambil beban studi maksimal hingga 24 SKS pada semester berjalan sesuai ketentuan KRS dan prasyarat mata kuliah.jika mahasiswa tersebut ipk <= 3,00 maka beban studi maksimal yang dapat diambil adalah 20 SKS pada semester berjalan sesuai ketentuan KRS dan prasyarat mata kuliah.",
+    "isi_teks": "Mahasiswa dengan Indeks Prestasi Semester (IPS) >= 3,00 pada semester sebelumnya berhak mengambil beban studi maksimal hingga 24 SKS pada semester berjalan sesuai ketentuan KRS dan prasyarat mata kuliah. Jika mahasiswa memperoleh IPS < 3,00 pada semester sebelumnya, maka beban studi maksimal yang dapat diambil adalah 20 SKS pada semester berjalan sesuai ketentuan KRS dan prasyarat mata kuliah.",
     "kata_kunci": ["sks", "ips", "ipk", "beban studi", "maksimal", "rencana studi", "krs", "prasyarat"]
+  },
+  {
+    "chunk_id": "PEDOMAN-IK-K02-KRS-01",
+    "kategori": "K-02",
+    "sumber": "Buku Panduan Akademik Prodi Ilmu Komputer - Pengisian dan Perubahan KRS",
+    "judul_bagian": "Prosedur Pengisian dan Batal-Tambah KRS",
+    "isi_teks": "Mahasiswa wajib mengisi Kartu Rencana Studi (KRS) pada masa registrasi akademik dengan persetujuan dosen wali. Perubahan rencana studi melalui mekanisme batal atau tambah mata kuliah hanya dapat dilakukan selama periode batal-tambah yang ditetapkan kalender akademik.",
+    "kata_kunci": ["krs", "batal", "tambah", "rencana studi", "dosen wali", "registrasi", "sks"]
+  },
+  {
+    "chunk_id": "PEDOMAN-IK-K02-PRASYARAT-01",
+    "kategori": "K-02",
+    "sumber": "Buku Kurikulum & Pedoman Prodi Ilmu Komputer - Prasyarat dan Perbaikan Nilai",
+    "judul_bagian": "Ketentuan Mata Kuliah Prasyarat dan Pengulangan Mata Kuliah",
+    "isi_teks": "Pengambilan mata kuliah lanjutan mewajibkan kelulusan atau pemenuhan mata kuliah prasyarat sesuai struktur kurikulum program studi. Mahasiswa juga dapat mengulang mata kuliah yang belum lulus atau untuk perbaikan nilai guna meningkatkan IPS dan IPK sesuai ketentuan beban SKS.",
+    "kata_kunci": ["prasyarat", "krs", "sks", "ips", "ipk", "mengulang", "nilai", "kurikulum"]
   },
   {
     "chunk_id": "PEDOMAN-IK-K03-KP-01",
@@ -32,11 +56,27 @@
     "kata_kunci": ["tugas akhir", "skripsi", "sidang", "seminar", "proposal", "syarat"]
   },
   {
+    "chunk_id": "PEDOMAN-IK-K03-PROPOSAL-01",
+    "kategori": "K-03",
+    "sumber": "Buku Kurikulum & Pedoman Prodi Ilmu Komputer - Proposal Tugas Akhir",
+    "judul_bagian": "Pengajuan Topik dan Seminar Proposal Tugas Akhir",
+    "isi_teks": "Sebelum menyusun Tugas Akhir atau skripsi, mahasiswa wajib mengajukan topik penelitian, memperoleh penetapan dosen pembimbing dari program studi, dan lulus seminar proposal sesuai ketentuan pedoman Tugas Akhir.",
+    "kata_kunci": ["proposal", "seminar", "tugas akhir", "skripsi", "pembimbing", "topik", "syarat"]
+  },
+  {
     "chunk_id": "PEDOMAN-IK-K04-LULUS-01",
     "kategori": "K-04",
     "sumber": "Buku Panduan Akademik Universitas Pertamina - Kelulusan & Yudisium",
     "judul_bagian": "Ketentuan Kelulusan dan Predikat Yudisium (Cumlaude)",
     "isi_teks": "Kelulusan dan penetapan predikat kelulusan termasuk cumlaude mengacu pada ketentuan IPK minimal, masa studi tepat waktu, penyelesaian tugas akhir, serta pemenuhan syarat akademik tanpa pelanggaran ketentuan.",
     "kata_kunci": ["lulus", "yudisium", "wisuda", "predikat", "cumlaude", "ipk", "syarat"]
+  },
+  {
+    "chunk_id": "PEDOMAN-IK-K04-MASASTUDI-01",
+    "kategori": "K-04",
+    "sumber": "Buku Panduan Akademik Universitas Pertamina - Masa Studi, Transkrip, dan Wisuda",
+    "judul_bagian": "Batas Masa Studi, Transkrip Akademik, dan Persyaratan Wisuda",
+    "isi_teks": "Mahasiswa program sarjana wajib menyelesaikan seluruh beban SKS kurikulum dalam batas masa studi maksimal yang ditetapkan universitas. Setelah dinyatakan lulus pada yudisium, mahasiswa berhak memperoleh transkrip akademik resmi dan mengikuti prosesi wisuda sesuai jadwal administrasi.",
+    "kata_kunci": ["masa studi", "lulus", "yudisium", "transkrip", "wisuda", "sks", "syarat"]
   }
 ]

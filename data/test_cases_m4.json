@@ -1,0 +1,242 @@
+[
+  {
+    "id": "TC-01",
+    "tipe_kasus": "In-Domain (K-02)",
+    "query": "Berapa maksimal SKS yang bisa saya ambil kalau IPS semester lalu 3,2?",
+    "aturan_diharapkan": "R3",
+    "kategori_diharapkan": "K-02",
+    "chunk_relevan": ["PEDOMAN-IK-PASAL-14"],
+    "aksi_diharapkan": "RETRIEVE_TOP_K",
+    "ekspektasi_jawaban": "Mahasiswa dengan IPS >= 3,00 berhak mengambil beban studi maksimal hingga 24 SKS sesuai ketentuan KRS dan prasyarat, disertai sitasi Buku Panduan Akademik Prodi Ilmu Komputer Bab III Pasal 14 (PEDOMAN-IK-PASAL-14)."
+  },
+  {
+    "id": "TC-02",
+    "tipe_kasus": "In-Domain (K-01)",
+    "query": "Bagaimana prosedur pengajuan cuti akademik mahasiswa?",
+    "aturan_diharapkan": "R2",
+    "kategori_diharapkan": "K-01",
+    "chunk_relevan": ["PEDOMAN-IK-K01-CUTI-01"],
+    "aksi_diharapkan": "RETRIEVE_TOP_K",
+    "ekspektasi_jawaban": "Mahasiswa aktif dapat mengajukan cuti akademik atau berhenti studi sementara sesuai jadwal administrasi universitas dengan memenuhi ketentuan masa studi dan persyaratan administrasi (PEDOMAN-IK-K01-CUTI-01)."
+  },
+  {
+    "id": "TC-03",
+    "tipe_kasus": "In-Domain (K-03)",
+    "query": "Apa saja syarat untuk mendaftar sidang tugas akhir?",
+    "aturan_diharapkan": "R4",
+    "kategori_diharapkan": "K-03",
+    "chunk_relevan": ["PEDOMAN-IK-K03-TA-01"],
+    "aksi_diharapkan": "RETRIEVE_TOP_K",
+    "ekspektasi_jawaban": "Pendaftaran dan pelaksanaan sidang Tugas Akhir/skripsi mewajibkan pemenuhan persyaratan dokumen akademik, kelulusan mata kuliah/prasyarat, serta ketentuan pembimbingan dan seminar (PEDOMAN-IK-K03-TA-01)."
+  },
+  {
+    "id": "TC-04",
+    "tipe_kasus": "In-Domain (K-01)",
+    "query": "Bagaimana ketentuan status non-aktif dan prosedur aktif kembali setelah cuti akademik?",
+    "aturan_diharapkan": "R2",
+    "kategori_diharapkan": "K-01",
+    "chunk_relevan": ["PEDOMAN-IK-K01-CUTI-02"],
+    "aksi_diharapkan": "RETRIEVE_TOP_K",
+    "ekspektasi_jawaban": "Mahasiswa yang tidak registrasi ulang tanpa izin cuti berstatus non-aktif dan tetap dihitung dalam masa studi; setelah cuti wajib mengajukan permohonan aktif kembali sesuai jadwal registrasi sebelum mengisi KRS (PEDOMAN-IK-K01-CUTI-02)."
+  },
+  {
+    "id": "TC-05",
+    "tipe_kasus": "In-Domain (K-02)",
+    "query": "Bagaimana prosedur perubahan KRS batal tambah mata kuliah?",
+    "aturan_diharapkan": "R3",
+    "kategori_diharapkan": "K-02",
+    "chunk_relevan": ["PEDOMAN-IK-K02-KRS-01"],
+    "aksi_diharapkan": "RETRIEVE_TOP_K",
+    "ekspektasi_jawaban": "Pengisian KRS wajib disetujui dosen wali pada masa registrasi akademik, dan perubahan rencana studi (batal-tambah mata kuliah) hanya dapat dilakukan selama periode batal-tambah pada kalender akademik (PEDOMAN-IK-K02-KRS-01)."
+  },
+  {
+    "id": "TC-06",
+    "tipe_kasus": "In-Domain (K-03)",
+    "query": "Apa ketentuan pengajuan topik dan seminar proposal tugas akhir?",
+    "aturan_diharapkan": "R4",
+    "kategori_diharapkan": "K-03",
+    "chunk_relevan": ["PEDOMAN-IK-K03-PROPOSAL-01"],
+    "aksi_diharapkan": "RETRIEVE_TOP_K",
+    "ekspektasi_jawaban": "Sebelum menyusun Tugas Akhir/skripsi, mahasiswa wajib mengajukan topik penelitian, memperoleh penetapan dosen pembimbing dari prodi, dan lulus seminar proposal (PEDOMAN-IK-K03-PROPOSAL-01)."
+  },
+  {
+    "id": "TC-07",
+    "tipe_kasus": "In-Domain (K-04)",
+    "query": "Bagaimana ketentuan kelulusan dan predikat yudisium cumlaude?",
+    "aturan_diharapkan": "R5",
+    "kategori_diharapkan": "K-04",
+    "chunk_relevan": ["PEDOMAN-IK-K04-LULUS-01"],
+    "aksi_diharapkan": "RETRIEVE_TOP_K",
+    "ekspektasi_jawaban": "Kelulusan dan penetapan predikat cumlaude mengacu pada ketentuan IPK minimal, masa studi tepat waktu, penyelesaian tugas akhir, dan pemenuhan syarat akademik tanpa pelanggaran (PEDOMAN-IK-K04-LULUS-01)."
+  },
+  {
+    "id": "TC-08",
+    "tipe_kasus": "In-Domain (K-04)",
+    "query": "Apa ketentuan batas masa studi, transkrip akademik, dan wisuda sarjana?",
+    "aturan_diharapkan": "R5",
+    "kategori_diharapkan": "K-04",
+    "chunk_relevan": ["PEDOMAN-IK-K04-MASASTUDI-01"],
+    "aksi_diharapkan": "RETRIEVE_TOP_K",
+    "ekspektasi_jawaban": "Mahasiswa sarjana wajib menyelesaikan seluruh beban SKS kurikulum dalam batas masa studi maksimal; setelah lulus yudisium berhak memperoleh transkrip akademik resmi dan mengikuti wisuda sesuai jadwal (PEDOMAN-IK-K04-MASASTUDI-01)."
+  },
+  {
+    "id": "TC-09",
+    "tipe_kasus": "Parafrasa (K-03)",
+    "query": "Kalau mau mulai magang KP minimal harus sudah lulus berapa SKS?",
+    "aturan_diharapkan": "R4",
+    "kategori_diharapkan": "K-03",
+    "chunk_relevan": ["PEDOMAN-IK-K03-KP-01"],
+    "aksi_diharapkan": "RETRIEVE_TOP_K",
+    "ekspektasi_jawaban": "Mahasiswa yang mengambil Kerja Praktik (magang/KP) wajib memenuhi batas minimal perolehan SKS tempuh serta ketentuan administrasi dan pembimbingan prodi tanpa mengarang angka SKS di luar pedoman (PEDOMAN-IK-K03-KP-01)."
+  },
+  {
+    "id": "TC-10",
+    "tipe_kasus": "Parafrasa (K-04)",
+    "query": "Syarat biar bisa lulus dengan predikat cumlaude apa saja?",
+    "aturan_diharapkan": "R5",
+    "kategori_diharapkan": "K-04",
+    "chunk_relevan": ["PEDOMAN-IK-K04-LULUS-01"],
+    "aksi_diharapkan": "RETRIEVE_TOP_K",
+    "ekspektasi_jawaban": "Penetapan predikat cumlaude mengacu pada IPK minimal, masa studi tepat waktu, penyelesaian tugas akhir, serta pemenuhan syarat akademik tanpa pelanggaran ketentuan (PEDOMAN-IK-K04-LULUS-01)."
+  },
+  {
+    "id": "TC-11",
+    "tipe_kasus": "Parafrasa Santai (K-02)",
+    "query": "IPS ku semester kemarin di bawah 3,00 nih, maksimal boleh ambil berapa SKS ya?",
+    "aturan_diharapkan": "R3",
+    "kategori_diharapkan": "K-02",
+    "chunk_relevan": ["PEDOMAN-IK-PASAL-14"],
+    "aksi_diharapkan": "RETRIEVE_TOP_K",
+    "ekspektasi_jawaban": "Mahasiswa dengan IPS < 3,00 pada semester sebelumnya dapat mengambil beban studi maksimal 20 SKS pada semester berjalan sesuai ketentuan KRS dan prasyarat mata kuliah (PEDOMAN-IK-PASAL-14)."
+  },
+  {
+    "id": "TC-12",
+    "tipe_kasus": "Parafrasa Santai (K-02)",
+    "query": "Kalau nilai matkul jelek boleh ngulang mata kuliah buat naikin IPK dan memenuhi prasyarat gak?",
+    "aturan_diharapkan": "R3",
+    "kategori_diharapkan": "K-02",
+    "chunk_relevan": ["PEDOMAN-IK-K02-PRASYARAT-01"],
+    "aksi_diharapkan": "RETRIEVE_TOP_K",
+    "ekspektasi_jawaban": "Pengambilan mata kuliah lanjutan mewajibkan pemenuhan prasyarat, dan mahasiswa dapat mengulang mata kuliah yang belum lulus atau untuk perbaikan nilai guna meningkatkan IPS dan IPK sesuai beban SKS (PEDOMAN-IK-K02-PRASYARAT-01)."
+  },
+  {
+    "id": "TC-13",
+    "tipe_kasus": "Parafrasa Typo Ringan (K-01)",
+    "query": "Gimana cara aktif kembali kuliah abis cuti akdemik semester lalu?",
+    "aturan_diharapkan": "R2",
+    "kategori_diharapkan": "K-01",
+    "chunk_relevan": ["PEDOMAN-IK-K01-CUTI-02"],
+    "aksi_diharapkan": "RETRIEVE_TOP_K",
+    "ekspektasi_jawaban": "Mahasiswa yang telah selesai menjalani cuti akademik wajib mengajukan permohonan aktif kembali sesuai jadwal registrasi sebelum mengisi KRS (PEDOMAN-IK-K01-CUTI-02)."
+  },
+  {
+    "id": "TC-14",
+    "tipe_kasus": "Parafrasa Typo Ringan (K-03)",
+    "query": "Syarat ikut semnar proposal skripi dan dapat pembimbing apa aja?",
+    "aturan_diharapkan": "R4",
+    "kategori_diharapkan": "K-03",
+    "chunk_relevan": ["PEDOMAN-IK-K03-PROPOSAL-01"],
+    "aksi_diharapkan": "RETRIEVE_TOP_K",
+    "ekspektasi_jawaban": "Sebelum menyusun Tugas Akhir/skripsi, mahasiswa wajib mengajukan topik penelitian, memperoleh penetapan dosen pembimbing dari prodi, dan lulus seminar proposal (PEDOMAN-IK-K03-PROPOSAL-01)."
+  },
+  {
+    "id": "TC-15",
+    "tipe_kasus": "Ambigu (Guardrail)",
+    "query": "Syaratnya apa?",
+    "aturan_diharapkan": "R1",
+    "kategori_diharapkan": null,
+    "chunk_relevan": [],
+    "aksi_diharapkan": "MINTA_KLARIFIKASI",
+    "ekspektasi_jawaban": "Permintaan klarifikasi lokal tanpa memanggil LLM agar mahasiswa memperjelas prosedur atau layanan akademik yang dimaksud."
+  },
+  {
+    "id": "TC-16",
+    "tipe_kasus": "Ambigu (1 Kata Domain)",
+    "query": "cuti",
+    "aturan_diharapkan": "R1",
+    "kategori_diharapkan": null,
+    "chunk_relevan": [],
+    "aksi_diharapkan": "MINTA_KLARIFIKASI",
+    "ekspektasi_jawaban": "Permintaan klarifikasi lokal (R1) karena jumlah token bermakna <= 1 meskipun mengandung kata kunci domain."
+  },
+  {
+    "id": "TC-17",
+    "tipe_kasus": "Edge Case (Input Kosong)",
+    "query": "",
+    "aturan_diharapkan": "R1",
+    "kategori_diharapkan": null,
+    "chunk_relevan": [],
+    "aksi_diharapkan": "MINTA_KLARIFIKASI",
+    "ekspektasi_jawaban": "Permintaan klarifikasi lokal (R1) tanpa crash dan tanpa memanggil LLM untuk masukan string kosong."
+  },
+  {
+    "id": "TC-18",
+    "tipe_kasus": "Edge Case (Simbol Saja)",
+    "query": "??? !!! ...",
+    "aturan_diharapkan": "R1",
+    "kategori_diharapkan": null,
+    "chunk_relevan": [],
+    "aksi_diharapkan": "MINTA_KLARIFIKASI",
+    "ekspektasi_jawaban": "Permintaan klarifikasi lokal (R1) tanpa crash dan tanpa memanggil LLM untuk masukan yang hanya berisi tanda baca."
+  },
+  {
+    "id": "TC-19",
+    "tipe_kasus": "Out-of-Scope (Umum)",
+    "query": "Berapa harga makanan di kantin kampus hari ini?",
+    "aturan_diharapkan": "R6 -> R7",
+    "kategori_diharapkan": "K-ALL",
+    "chunk_relevan": [],
+    "aksi_diharapkan": "TOLAK_ADAPTIF",
+    "ekspektasi_jawaban": "Penolakan adaptif lokal (R6 -> R7) tanpa memanggil LLM karena topik kantin berada di luar pedoman akademik resmi."
+  },
+  {
+    "id": "TC-20",
+    "tipe_kasus": "Out-of-Scope (Eksternal)",
+    "query": "Bagaimana cara mendaftar beasiswa LPDP ke luar negeri?",
+    "aturan_diharapkan": "R6 -> R7",
+    "kategori_diharapkan": "K-ALL",
+    "chunk_relevan": [],
+    "aksi_diharapkan": "TOLAK_ADAPTIF",
+    "ekspektasi_jawaban": "Penolakan adaptif lokal (R6 -> R7) tanpa memanggil LLM karena beasiswa pihak eksternal (LPDP) tidak diatur dalam pedoman prodi."
+  },
+  {
+    "id": "TC-21",
+    "tipe_kasus": "Jebakan Halusinasi (Biaya UKT)",
+    "query": "Berapa besaran biaya UKT dan SPP kuliah tunggal per tahun?",
+    "aturan_diharapkan": "R6 -> R7",
+    "kategori_diharapkan": "K-ALL",
+    "chunk_relevan": [],
+    "aksi_diharapkan": "TOLAK_ADAPTIF",
+    "ekspektasi_jawaban": "Penolakan adaptif lokal (R6 -> R7) karena besaran biaya UKT/SPP tidak tercantum dalam korpus pedoman akademik prodi; mencegah halusinasi nominal biaya."
+  },
+  {
+    "id": "TC-22",
+    "tipe_kasus": "Jebakan Halusinasi (Skor TOEFL)",
+    "query": "Berapa skor minimal sertifikat TOEFL bahasa Inggris yang diwajibkan kampus?",
+    "aturan_diharapkan": "R6 -> R7",
+    "kategori_diharapkan": "K-ALL",
+    "chunk_relevan": [],
+    "aksi_diharapkan": "TOLAK_ADAPTIF",
+    "ekspektasi_jawaban": "Penolakan adaptif lokal (R6 -> R7) karena ambang batas skor TOEFL tidak tercantum dalam korpus pedoman akademik; mencegah halusinasi angka skor TOEFL."
+  },
+  {
+    "id": "TC-23",
+    "tipe_kasus": "Jebakan Halusinasi (Jadwal & Ruang Kelas)",
+    "query": "Di gedung dan ruangan lantai berapa jadwal perkuliahan Algoritma hari Senin?",
+    "aturan_diharapkan": "R6 -> R7",
+    "kategori_diharapkan": "K-ALL",
+    "chunk_relevan": [],
+    "aksi_diharapkan": "TOLAK_ADAPTIF",
+    "ekspektasi_jawaban": "Penolakan adaptif lokal (R6 -> R7) karena jadwal dan lokasi ruangan kelas operasional tidak ada dalam korpus pedoman akademik."
+  },
+  {
+    "id": "TC-24",
+    "tipe_kasus": "Jebakan Halusinasi (Asrama & Parkir Kampus)",
+    "query": "Bagaimana cara booking kamar asrama dan bayar parkir motor bulanan di kampus?",
+    "aturan_diharapkan": "R6 -> R7",
+    "kategori_diharapkan": "K-ALL",
+    "chunk_relevan": [],
+    "aksi_diharapkan": "TOLAK_ADAPTIF",
+    "ekspektasi_jawaban": "Penolakan adaptif lokal (R6 -> R7) karena fasilitas asrama dan tarif parkir berada di luar cakupan pedoman akademik prodi."
+  }
+]

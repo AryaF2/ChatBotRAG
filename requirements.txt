@@ -1,6 +1,9 @@
-# Dependensi Prototipe v1 (Milestone 3) - Chatbot FAQ Akademik Prodi Ilmu Komputer
-# Seluruh teknik AI inti (Rule Engine R1-R7 & TF-IDF Cosine Retriever) berjalan
-# menggunakan Python Standard Library (Python 3.10+) tanpa dependensi eksternal wajib.
-#
+# Dependensi Prototipe v2 (Milestone 4) - Chatbot FAQ Akademik Prodi Ilmu Komputer
+# Teknik AI inti (mode v1: Rule Engine R1-R7 & TF-IDF Cosine Retriever) berjalan
+# menggunakan Python Standard Library (Python 3.10+).
+# Integrasi LLM (mode rag & baseline) menggunakan Google Gemini API SDK resmi:
+google-genai>=1.0.0
+python-dotenv>=1.0.0
+
 # Opsional (untuk stemming bahasa Indonesia berbasis kamus; sistem memiliki fallback ringan):
 # PySastrawi>=1.2.0
